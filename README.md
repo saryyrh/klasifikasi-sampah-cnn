@@ -10,13 +10,13 @@ Proyek akhir mata kuliah **Pengenalan Pola** (Informatika — Universitas Jender
 
 ## Struktur Repositori
 * `preprocess.py` — Skrip otomatisasi pembersihan, konversi RGB, *resizing*, dan *stratified splitting* dataset.
-* `Project_Akhir_JST.ipynb` — Notebook Google Colab untuk akuisisi data dari Kaggle dan eksekusi pra-pemrosesan.
+* `Project_Akhir.ipynb` — Notebook Google Colab untuk akuisisi data dari Kaggle dan eksekusi pra-pemrosesan.
 * `Training_CNN_Sampah.ipynb` — Notebook Google Colab untuk augmentasi data *on-the-fly*, pelatihan model CNN, visualisasi kurva, dan evaluasi *confusion matrix*.
 * `requirements.txt` — Daftar dependensi pustaka Python yang diperlukan.
 
 ## Tautan Dataset Siap Pakai & Bobot Model Terbaik
 Karena ukuran berkas melebihi batas unggahan GitHub, dataset hasil pra-pemrosesan (`data_siap.zip`) dan bobot model terbaik (`best_cnn_sampah.keras`) disimpan pada tautan berikut:
-* **Google Drive (Dataset & Model):** `[TEMPEL_LINK_GOOGLE_DRIVE_KALIAN_DI_SINI]`
+* **Google Drive (Dataset & Model):** `https://drive.google.com/drive/folders/1c25gNSXnsRe66dR_HU0EWmY1NJisfxI-?usp=sharing`
 
 ## Cara Menjalankan
 1. Instal dependensi yang dibutuhkan:
