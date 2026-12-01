@@ -1,6 +1,6 @@
 # Klasifikasi Citra Sampah Organik dan Anorganik Daur Ulang Menggunakan CNN
 
-Proyek akhir mata kuliah **Pengenalan Pola / Jaringan Syaraf Tiruan** (Informatika — Universitas Jenderal Soedirman) yang mengimplementasikan arsitektur *Convolutional Neural Network* (CNN) untuk klasifikasi biner citra sampah ke dalam kelas **Organic (O)** dan **Recyclable (R)**.
+Proyek akhir mata kuliah **Pengenalan Pola** (Informatika — Universitas Jenderal Soedirman) yang mengimplementasikan arsitektur *Convolutional Neural Network* (CNN) untuk klasifikasi biner citra sampah ke dalam kelas **Organic (O)** dan **Recyclable (R)**.
 
 ## Ringkasan Hasil Eksperimen
 * **Dataset:** [Waste Classification Data (Kaggle)](https://www.kaggle.com/datasets/techsash/waste-classification-data) — 25.077 citra RGB ($224 \times 224$ piksel)
